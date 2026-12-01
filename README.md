@@ -74,7 +74,11 @@ Project Folder Name/
 └── requirements.txt    <- requirements file for the list of plugin(s) & functions
 ```
 
-\n\n### Course lab examples\n\n- [R42-T001: Fashion-MNIST image contract smoke fixture](course-labs/r42-t001/README.md) — a standard-library validator and synthetic test fixture.\n\nPlease follow the [Code of Conduct](https://github.com/abhisheks008/DL-Simplified/blob/main/Code_of_conduct.md) and [Contributing Guidelines](https://github.com/abhisheks008/DL-Simplified/blob/main/CONTRIBUTING.md) while contributing in this project repository.
+
+
+### Course lab examples
+
+- [R42-T001: Fashion-MNIST image contract smoke fixture](course-labs/r42-t001/README.md) — a standard-library validator and synthetic test fixture.\n\nPlease follow the [Code of Conduct](https://github.com/abhisheks008/DL-Simplified/blob/main/Code_of_conduct.md) and [Contributing Guidelines](https://github.com/abhisheks008/DL-Simplified/blob/main/CONTRIBUTING.md) while contributing in this project repository.
 
 ## 🧮 Workflow
 - Go through the project repository and the [README](https://github.com/World-of-ML/DL-Simplified/blob/main/README.md) to get an idea about this repository.
