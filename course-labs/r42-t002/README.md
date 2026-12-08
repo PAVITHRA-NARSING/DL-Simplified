@@ -4,6 +4,8 @@ This bounded example builds a deterministic train/validation/test manifest for s
 
 `pipeline.py` keeps every `group_id` and any supplied `user_id` in one split, assigns each record exactly once, and validates that the manifest has no repeated, missing, or unknown IDs. If records include timestamps, it creates contiguous chronological splits and raises an error when group/user isolation makes a chronological split impossible. For this six-record fixture, equal split fractions put two records (one per label) into each split. The standard-library implementation uses a fixed default seed (`0`), so it runs offline on CPU. The checked-in `manifest.json` records the exact record IDs produced for this fixture.
 
+Tested with Python 3.9.6, using only the Python standard library.
+
 Run from the repository root:
 
 ```sh
