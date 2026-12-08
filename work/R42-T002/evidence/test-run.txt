@@ -1,0 +1,19 @@
+$ python3 -m unittest discover -s course-labs/r42-t002 -p "test_*.py"
+test_default_manifest_matches_checked_in_record_ids (test_pipeline.SplitManifestTests) ... ok
+test_each_group_stays_in_one_split (test_pipeline.SplitManifestTests) ... ok
+test_fixture_has_six_records_and_expected_pixel_patterns (test_pipeline.SplitManifestTests) ... ok
+test_manifest_is_deterministic_and_has_explicit_splits (test_pipeline.SplitManifestTests) ... ok
+test_rejects_invalid_split_fractions (test_pipeline.SplitManifestTests) ... ok
+test_requires_three_distinct_groups_for_nonempty_splits (test_pipeline.SplitManifestTests) ... ok
+test_split_ids_are_disjoint_and_cover_fixture (test_pipeline.SplitManifestTests) ... ok
+test_time_aware_records_are_chronological_and_keep_users_together (test_pipeline.SplitManifestTests) ... ok
+test_time_aware_split_rejects_interleaved_group_times (test_pipeline.SplitManifestTests) ... ok
+test_validator_rejects_duplicate_record_ids (test_pipeline.SplitManifestTests) ... ok
+test_validator_rejects_group_leakage (test_pipeline.SplitManifestTests) ... ok
+test_validator_rejects_missing_or_unknown_manifest_ids (test_pipeline.SplitManifestTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+exit_status=0
