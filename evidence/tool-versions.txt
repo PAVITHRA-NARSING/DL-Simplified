@@ -1,3 +1,0 @@
-Python 3.9.6
-Darwin Pavithras-MacBook-Air.local 27.2.0 Darwin Kernel Version 27.2.0: Wed Oct 14 23:48:06 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T8142 arm64
-Dependencies: Python standard library only.
