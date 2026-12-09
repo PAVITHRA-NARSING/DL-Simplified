@@ -1,0 +1,23 @@
+{
+  "input_fixture": "fixture.json",
+  "expected_manifest": {
+    "train": ["diagonal-02", "zero-01"],
+    "validation": ["diagonal-03", "zero-03"],
+    "test": ["diagonal-01", "zero-02"]
+  },
+  "actual_manifest": {
+    "train": ["diagonal-02", "zero-01"],
+    "validation": ["diagonal-03", "zero-03"],
+    "test": ["diagonal-01", "zero-02"]
+  },
+  "invariants": [
+    "every record ID appears once",
+    "groups and supplied users do not cross splits",
+    "both labels appear in each split for this fixture",
+    "time-aware splits are chronological when timestamps are supplied"
+  ],
+  "test_command": "python3 -m unittest discover -s course-labs/r42-t002 -p \"test_*.py\"",
+  "test_count": 12,
+  "result": "passed",
+  "negative_control": "Mutating an expected fixture size from 6 to 7 caused the suite to fail (exit status 1)."
+}
