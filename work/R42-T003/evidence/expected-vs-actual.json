@@ -1,0 +1,57 @@
+{
+  "input_fixture": "fixture.json",
+  "fixed_seed": 0,
+  "manifest": "manifest.json",
+  "expected": {
+    "training_label_counts": {
+      "0": 1,
+      "1": 1
+    },
+    "predicted_class": 0,
+    "test_ids": [
+      "zero-02",
+      "diagonal-02"
+    ],
+    "accuracy": 0.5,
+    "confusion": {
+      "true_negative": 1,
+      "false_positive": 0,
+      "false_negative": 1,
+      "true_positive": 0
+    }
+  },
+  "actual": {
+    "training_ids": [
+      "zero-01",
+      "diagonal-01"
+    ],
+    "training_label_counts": {
+      "0": 1,
+      "1": 1
+    },
+    "predicted_class": 0,
+    "test_ids": [
+      "zero-02",
+      "diagonal-02"
+    ],
+    "predictions": [
+      {
+        "record_id": "zero-02",
+        "actual": 0,
+        "predicted": 0
+      },
+      {
+        "record_id": "diagonal-02",
+        "actual": 1,
+        "predicted": 0
+      }
+    ],
+    "accuracy": 0.5,
+    "confusion": {
+      "true_negative": 1,
+      "false_positive": 0,
+      "false_negative": 1,
+      "true_positive": 0
+    }
+  }
+}

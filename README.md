@@ -74,6 +74,10 @@ Project Folder Name/
 └── requirements.txt    <- requirements file for the list of plugin(s) & functions
 ```
 
+## S&AI course lab fixtures
+
+- [R42-T003: Majority-class image baseline](course-labs/r42-t003/README.md) — a deterministic, group-isolated baseline on a synthetic 4×4 grayscale fixture.
+
 Please follow the [Code of Conduct](https://github.com/abhisheks008/DL-Simplified/blob/main/Code_of_conduct.md) and [Contributing Guidelines](https://github.com/abhisheks008/DL-Simplified/blob/main/CONTRIBUTING.md) while contributing in this project repository.
 
 ## 🧮 Workflow
