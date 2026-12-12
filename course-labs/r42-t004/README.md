@@ -23,7 +23,7 @@ The fixture uses an explicit group-isolated split: group-a is train, group-c
 is validation and group-b is test. These records verify input and metric
 behavior only; no model is trained and no real dataset is used.
 
-Tested with Python 3.9.6; the implementation uses only the Python standard
+Tested with Python 3.13.18; the implementation uses only the Python standard
 library.
 
 From the repository root, run:
