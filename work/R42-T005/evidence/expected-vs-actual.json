@@ -1,0 +1,15 @@
+{
+  "training_ids":["zero-01","alternating-01"],
+  "sample_rate_hz":8000,
+  "expected_scale":1,
+  "actual_scale":1.0,
+  "expected_shape":[1,8],
+  "actual_shape":[1,8],
+  "expected_dtype":"Python float",
+  "actual_dtype":"Python float",
+  "expected_zero_output":[[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]],
+  "actual_zero_output":[[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]],
+  "expected_alternating_output":[[-1.0,1.0,-1.0,1.0,-1.0,1.0,-1.0,1.0]],
+  "actual_alternating_output":[[-1.0,1.0,-1.0,1.0,-1.0,1.0,-1.0,1.0]],
+  "deliberate_contamination":"rejected with ValueError before scale is fitted"
+}

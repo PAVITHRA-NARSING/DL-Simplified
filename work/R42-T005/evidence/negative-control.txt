@@ -1,0 +1,27 @@
+..F....
+======================================================================
+FAIL: test_fit_training_only_output_shape_dtype_values (test_pipeline.AudioTests.test_fit_training_only_output_shape_dtype_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "course-labs/r42-t005/test_pipeline.py", line 44, in test_fit_training_only_output_shape_dtype_values
+    self.assertEqual(self.transformer.transform(BY["alternating-03"]),[[0.0]*8])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [[-1.0, 1.0, -1.0, 1.0, -1.0, 1.0, -1.0, 1.0]] != [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]
+
+First differing element 0:
+[-1.0, 1.0, -1.0, 1.0, -1.0, 1.0, -1.0, 1.0]
+[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+- [[-1.0, 1.0, -1.0, 1.0, -1.0, 1.0, -1.0, 1.0]]
+?   ^^    ^    ^^    ^    ^^    ^    ^^    ^
+
++ [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]
+?   ^    ^    ^    ^    ^    ^    ^    ^
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (failures=1)
+
+exit_status=1
