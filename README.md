@@ -77,6 +77,7 @@ Project Folder Name/
 ## S&AI course lab fixtures
 
 - [R42-T003: Majority-class image baseline](course-labs/r42-t003/README.md) — a deterministic, group-isolated baseline on a synthetic 4×4 grayscale fixture.
+- [R42-T004: Explicit evaluation metrics](course-labs/r42-t004/README.md) — binary classification and regression metric checks with defined averaging and zero handling.
 
 Please follow the [Code of Conduct](https://github.com/abhisheks008/DL-Simplified/blob/main/Code_of_conduct.md) and [Contributing Guidelines](https://github.com/abhisheks008/DL-Simplified/blob/main/CONTRIBUTING.md) while contributing in this project repository.
 
