@@ -1,0 +1,4 @@
+Python: 3.9.6
+Implementation: CPython
+Platform: macOS-27.2.1-arm64-arm-64bit
+Dependencies: Python standard library only
