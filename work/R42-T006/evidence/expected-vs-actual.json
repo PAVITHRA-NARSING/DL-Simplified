@@ -1,0 +1,52 @@
+{
+  "task_id": "R42-T006",
+  "dataset": "synthetic smoke fixture only",
+  "seed": 42,
+  "epochs": 1,
+  "step_count": 4,
+  "loss": 0.7223819868390539,
+  "splits": {
+    "train": [
+      {
+        "record_id": "t006-04",
+        "expected_label": 1,
+        "actual_label": 1,
+        "probability_label_1": 0.582758698612
+      },
+      {
+        "record_id": "t006-05",
+        "expected_label": 1,
+        "actual_label": 1,
+        "probability_label_1": 0.582758698612
+      },
+      {
+        "record_id": "t006-01",
+        "expected_label": 0,
+        "actual_label": 0,
+        "probability_label_1": 0.391750609368
+      },
+      {
+        "record_id": "t006-02",
+        "expected_label": 0,
+        "actual_label": 0,
+        "probability_label_1": 0.391750609368
+      }
+    ],
+    "validation": [
+      {
+        "record_id": "t006-03",
+        "expected_label": 0,
+        "actual_label": 0,
+        "probability_label_1": 0.391750609368
+      }
+    ],
+    "test": [
+      {
+        "record_id": "t006-06",
+        "expected_label": 1,
+        "actual_label": 1,
+        "probability_label_1": 0.582758698612
+      }
+    ]
+  }
+}
