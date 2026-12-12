@@ -1,0 +1,43 @@
+{
+  "task_id": "R42-T007",
+  "dataset": "synthetic image fixture only",
+  "reloaded_config_matches_seeded_config": true,
+  "splits": {
+    "train": [
+      {
+        "record_id": "t007-01",
+        "expected_label": 0,
+        "actual_label": 0
+      },
+      {
+        "record_id": "t007-02",
+        "expected_label": 0,
+        "actual_label": 0
+      },
+      {
+        "record_id": "t007-05",
+        "expected_label": 1,
+        "actual_label": 1
+      },
+      {
+        "record_id": "t007-06",
+        "expected_label": 1,
+        "actual_label": 1
+      }
+    ],
+    "validation": [
+      {
+        "record_id": "t007-03",
+        "expected_label": 0,
+        "actual_label": 0
+      }
+    ],
+    "test": [
+      {
+        "record_id": "t007-04",
+        "expected_label": 1,
+        "actual_label": 1
+      }
+    ]
+  }
+}
