@@ -1,0 +1,68 @@
+{
+  "scope": "synthetic pipeline verification only; not FER-2013 or real-world performance",
+  "transformation": "reverse record order and align predictions by record_id",
+  "record_ids_original": [
+    "t009-01",
+    "t009-02",
+    "t009-03",
+    "t009-04",
+    "t009-05",
+    "t009-06"
+  ],
+  "record_ids_reordered": [
+    "t009-06",
+    "t009-05",
+    "t009-04",
+    "t009-03",
+    "t009-02",
+    "t009-01"
+  ],
+  "expected_predictions_by_id": {
+    "t009-01": 0,
+    "t009-02": 0,
+    "t009-03": 0,
+    "t009-04": 1,
+    "t009-05": 1,
+    "t009-06": 1
+  },
+  "actual_predictions_by_id": {
+    "t009-06": 1,
+    "t009-05": 1,
+    "t009-04": 1,
+    "t009-03": 0,
+    "t009-02": 0,
+    "t009-01": 0
+  },
+  "expected_aligned": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "actual_aligned": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "matches_after_id_alignment": true,
+  "unsupported_input": "3-column image (expected 4x4)",
+  "explicit_splits": {
+    "train": [
+      "t009-01",
+      "t009-02",
+      "t009-04",
+      "t009-05"
+    ],
+    "validation": [
+      "t009-03"
+    ],
+    "test": [
+      "t009-06"
+    ]
+  }
+}
