@@ -78,6 +78,7 @@ Project Folder Name/
 
 - [R42-T003: Majority-class image baseline](course-labs/r42-t003/README.md) — a deterministic, group-isolated baseline on a synthetic 4×4 grayscale fixture.
 - [R42-T004: Explicit evaluation metrics](course-labs/r42-t004/README.md) — binary classification and regression metric checks with defined averaging and zero handling.
+- [R42-T010: Saved image pipeline interface](course-labs/r42-t010/README.md) — saves and validates a versioned JSON config before prediction.
 
 Please follow the [Code of Conduct](https://github.com/abhisheks008/DL-Simplified/blob/main/Code_of_conduct.md) and [Contributing Guidelines](https://github.com/abhisheks008/DL-Simplified/blob/main/CONTRIBUTING.md) while contributing in this project repository.
 
@@ -230,3 +231,4 @@ If you'd like to contact me, you can reach me through my social media handles.
 
 - [R42-T002: group-aware split manifest](course-labs/r42-t002/README.md) — deterministic train, validation, and test IDs for a synthetic image fixture.
 - [R42-T006: Bounded CPU smoke run](course-labs/r42-t006/README.md) — one seeded epoch with four updates on a synthetic image fixture.
+
