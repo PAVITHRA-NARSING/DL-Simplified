@@ -1,0 +1,5 @@
+{
+  "train":["zero-01","alternating-01"],
+  "validation":["zero-03","alternating-03"],
+  "test":["zero-02","alternating-02"]
+}

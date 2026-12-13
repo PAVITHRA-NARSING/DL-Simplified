@@ -237,3 +237,5 @@ If you'd like to contact me, you can reach me through my social media handles.
 
 - [R42-T002: group-aware split manifest](course-labs/r42-t002/README.md) — deterministic train, validation, and test IDs for a synthetic image fixture.
 - [R42-T006: Bounded CPU smoke run](course-labs/r42-t006/README.md) — one seeded epoch with four updates on a synthetic image fixture.
+- [R42-T005: Explicit fixed-rate audio preprocessing](course-labs/r42-t005/README.md) — synthetic audio shape, sample-rate, normalization, and leakage checks.
+
