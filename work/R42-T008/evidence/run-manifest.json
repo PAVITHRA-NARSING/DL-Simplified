@@ -1,0 +1,11 @@
+{
+  "task_id": "R42-T008",
+  "issue": 8,
+  "branch": "R42-T008",
+  "organization_base": "S-AI-Final-Projects-SMRU/DL-Simplified@main",
+  "base_commit": "b49fcea6ce4aa3085dc5f4c341d2abac63159706",
+  "fixture_scope": "six synthetic 4x4 grayscale records; not EuroSAT",
+  "test_command": "python3 -m unittest discover -s course-labs/r42-t008 -p 'test_*.py'",
+  "test_count": 8,
+  "negative_control": "intentional wrong expected error_count; exits 1"
+}

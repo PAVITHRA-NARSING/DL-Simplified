@@ -1,0 +1,22 @@
+Control: changed the expected binary precision from 0.5 to 1.0 in a temporary test copy.
+$ python3 -m unittest discover -s course-labs/r42-t004 -p "test_*.py"
+F.......
+======================================================================
+FAIL: test_classification_example_binary_metrics_and_confusion (test_pipeline.MetricTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/r42-t004-negative/course-labs/r42-t004/test_pipeline.py", line 44, in test_classification_example_binary_metrics_and_confusion
+    self.assertEqual(result["binary"], {"precision": 1.0, "recall": 0.5, "f1": 0.5})
+AssertionError: {'precision': 0.5, 'recall': 0.5, 'f1': 0.5} != {'precision': 1.0, 'recall': 0.5, 'f1': 0.5}
+- {'f1': 0.5, 'precision': 0.5, 'recall': 0.5}
+?                           --
+
++ {'f1': 0.5, 'precision': 1.0, 'recall': 0.5}
+?                          ++
+
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=1)
+exit_status=1
