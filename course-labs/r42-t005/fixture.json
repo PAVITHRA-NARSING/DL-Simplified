@@ -1,0 +1,13 @@
+{
+  "description": "Synthetic shape/processing fixture only; not UrbanSound8K audio.",
+  "sample_rate": 8000,
+  "channel_time_layout": "channels_first",
+  "records": [
+    {"record_id":"zero-01","group_id":"group-a","sample_rate":8000,"samples":[[0,0,0,0,0,0,0,0]],"label":0},
+    {"record_id":"alternating-01","group_id":"group-a","sample_rate":8000,"samples":[[-1,1,-1,1,-1,1,-1,1]],"label":1},
+    {"record_id":"zero-02","group_id":"group-b","sample_rate":8000,"samples":[[0,0,0,0,0,0,0,0]],"label":0},
+    {"record_id":"alternating-02","group_id":"group-b","sample_rate":8000,"samples":[[-1,1,-1,1,-1,1,-1,1]],"label":1},
+    {"record_id":"zero-03","group_id":"group-c","sample_rate":8000,"samples":[[0,0,0,0,0,0,0,0]],"label":0},
+    {"record_id":"alternating-03","group_id":"group-c","sample_rate":8000,"samples":[[-1,1,-1,1,-1,1,-1,1]],"label":1}
+  ]
+}

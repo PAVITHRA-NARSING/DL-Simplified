@@ -1,0 +1,3 @@
+Python: 3.13.18
+Dependencies: Python standard library only.
+Fixture: synthetic and offline; no external audio or paid service.
