@@ -1,0 +1,24 @@
+{
+  "task_id": "R42-T007",
+  "command": "python3 -m unittest discover -s course-labs/r42-t007 -p \"test_*.py\"",
+  "test_count": 9,
+  "seed": 42,
+  "schema_version": 1,
+  "feature_order": "row-major 4x4",
+  "split_sizes": {
+    "test": 1,
+    "train": 4,
+    "validation": 1
+  },
+  "algorithm": {
+    "comparison": "strictly_greater",
+    "input_shape": [
+      4,
+      4
+    ],
+    "name": "nonzero-total-intensity-baseline",
+    "threshold": 0
+  },
+  "dependencies": "Python standard library only",
+  "scope": "configuration and deterministic pipeline verification on synthetic data"
+}
