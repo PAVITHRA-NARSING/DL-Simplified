@@ -1,0 +1,6 @@
+$ python3 course-labs/r42-t007/negative_control.py
+Traceback (most recent call last):
+  File "/private/tmp/r42-t007/course-labs/r42-t007/negative_control.py", line 12, in <module>
+    assert actual == wrong_expected, f"intentional negative control: expected {wrong_expected}, got {actual}"
+AssertionError: intentional negative control: expected [0], got [1]
+exit_status=1 (non-zero expected)

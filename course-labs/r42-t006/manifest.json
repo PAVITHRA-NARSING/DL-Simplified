@@ -1,0 +1,20 @@
+{
+  "task_id": "R42-T006",
+  "schema_version": 1,
+  "seed": 42,
+  "image_shape": [4, 4],
+  "pixel_range": [0, 255],
+  "splits": {
+    "train": ["t006-04", "t006-05", "t006-01", "t006-02"],
+    "validation": ["t006-03"],
+    "test": ["t006-06"]
+  },
+  "algorithm": {
+    "name": "two-parameter logistic baseline",
+    "description": "Synthetic-fixture smoke model; not a useful crack detector",
+    "epochs": 1,
+    "learning_rate": 1.0,
+    "max_update_steps": 20,
+    "feature": "sum(pixels) / 1020"
+  }
+}

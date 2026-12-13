@@ -1,0 +1,45 @@
+{
+  "algorithm": {
+    "comparison": "strictly_greater",
+    "input_shape": [
+      4,
+      4
+    ],
+    "name": "nonzero-total-intensity-baseline",
+    "threshold": 0
+  },
+  "feature_order": [
+    "pixel_r0_c0",
+    "pixel_r0_c1",
+    "pixel_r0_c2",
+    "pixel_r0_c3",
+    "pixel_r1_c0",
+    "pixel_r1_c1",
+    "pixel_r1_c2",
+    "pixel_r1_c3",
+    "pixel_r2_c0",
+    "pixel_r2_c1",
+    "pixel_r2_c2",
+    "pixel_r2_c3",
+    "pixel_r3_c0",
+    "pixel_r3_c1",
+    "pixel_r3_c2",
+    "pixel_r3_c3"
+  ],
+  "schema_version": 1,
+  "seed": 42,
+  "splits": {
+    "test": [
+      "t007-04"
+    ],
+    "train": [
+      "t007-01",
+      "t007-02",
+      "t007-05",
+      "t007-06"
+    ],
+    "validation": [
+      "t007-03"
+    ]
+  }
+}

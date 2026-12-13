@@ -1,0 +1,11 @@
+{
+  "task_id": "R42-T006",
+  "command": "python3 -m unittest discover -s course-labs/r42-t006 -p \"test_*.py\"",
+  "test_count": 8,
+  "seed": 42,
+  "epochs": 1,
+  "update_steps": 4,
+  "maximum_update_steps": 20,
+  "dependencies": "Python standard library only",
+  "scope": "synthetic interface smoke test, not Concrete Crack Images"
+}
